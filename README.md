@@ -116,9 +116,3 @@ Select the required location and save the design.
 <img width="1025" height="715" alt="Screenshot 2026-11-16 031725" src="https://github.com/user-attachments/assets/50505f96-f584-4af2-9dec-f13659baf333" />
 
 
-
-## OUTPUT:
-<img width="1021" height="707" alt="Screenshot 2026-11-16 031912" src="https://github.com/user-attachments/assets/8a90f9f2-1592-4c39-b33c-f2e86397a330" />
-
-## RESULT:
-Thus, 3D model is created from orthographic projection.

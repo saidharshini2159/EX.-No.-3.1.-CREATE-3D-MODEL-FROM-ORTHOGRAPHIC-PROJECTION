@@ -113,6 +113,7 @@ Select the required location and save the design.
 ## INPUT:
 <img width="800" height="676" alt="Screenshot 2026-11-16 031646" src="https://github.com/user-attachments/assets/1fa4a275-05dc-4e7e-b845-15d2a42a0f87" />
 ## OUTPUT
-<img width="1025" height="715" alt="Screenshot 2026-11-16 031725" src="https://github.com/user-attachments/assets/50505f96-f584-4af2-9dec-f13659baf333" />
+<img width="1025" height="715" alt="Screenshot 2026-11-16 031725" src="https://github.com/user-attachments/assets/92fc2c13-9927-4202-b65e-8fa00e5ae7c4" />
+
 
 
